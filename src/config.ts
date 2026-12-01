@@ -1,0 +1,1 @@
+export const config = {title:'Agent Studio', agent:'Research Agent', headline:'What shall we explore?', subtitle:'A workspace for intelligent agents and new ideas.', prompts:['Analyze a dataset','Explore a research topic','Solve a problem']};
